@@ -1,6 +1,6 @@
 # The data directory is prepared on the build platform so the final stage has no
 # RUN steps; that lets `docker buildx` produce arm64/amd64 images without emulation.
-FROM --platform=$BUILDPLATFORM alpine:3.22 AS prep
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS prep
 RUN mkdir -p /out/data
 
 FROM node:24-alpine

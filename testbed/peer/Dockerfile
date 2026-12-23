@@ -1,8 +1,8 @@
 # A headless RustDesk peer (the "remote computer") for end-to-end tests of the
 # browser client. It runs RustDesk on a virtual X display showing a test pattern.
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
-ARG RUSTDESK_VERSION=1.5.1
+ARG RUSTDESK_VERSION=1.5.5
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates curl xvfb x11-apps xterm dbus-x11 procps libayatana-appindicator3-1 x11-xserver-utils xclip \
  && curl -fsSL -o /tmp/rustdesk.deb \
